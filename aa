@@ -1,0 +1,11 @@
+print("Hello, World!")
+age = 67
+print("อายุของคุณ",age,"ปี")
+a = 40
+b = 27
+
+sum_result = a + b      
+multiply_result = a * b 
+
+print("ผลบวก:", sum_result)
+print("ผลคูณ:", multiply_result)
